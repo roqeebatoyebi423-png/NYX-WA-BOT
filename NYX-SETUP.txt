@@ -1,0 +1,31 @@
+NYX WHATSAPP BOT — ORIGINAL AQUA MD V2.4.1 REPLICA
+
+This package keeps the original AQUA MD V2.4.1 source, command handler, plugins,
+assets, database structure, and dependency set. Branding is changed to NYX.
+The original command names and aliases have not been renamed.
+
+STARTUP
+1. Use Node.js 20.
+2. Install dependencies with: npm install
+3. Copy .env.example to .env.
+4. Create a Telegram bot with @BotFather and put its token in TELEGRAM_BOT_TOKEN.
+5. Start with: npm start
+6. Open your Telegram bot, send /start, then send:
+   /pair 234XXXXXXXXXX
+   Use your own WhatsApp number with country code, digits only.
+7. The WhatsApp pairing code is sent back to Telegram when detected.
+
+PICTURE
+Put your NYX picture at: nyx-media/nyx.jpg
+The settings file automatically uses it for the menu thumbnail and local thumbnail
+fallback. If the file is absent, the original thumbnail remains as fallback.
+
+IMPORTANT
+Do not share your Telegram bot token with anyone. If you set
+TELEGRAM_ALLOWED_CHAT_ID in .env, only that Telegram chat can use /pair.
+The WhatsApp pairing code is private; enter it only in WhatsApp's Linked devices flow.
+
+OWNER / SERVICE SETTINGS
+Set OWNER_NUMBER, OWNER_NAME, REST_API_KEY, PANEL_DOMAIN, PANEL_API_KEY, and
+PANEL_CLIENT_API_KEY in .env if you use those features. Third-party owner/payment
+credentials from the source author's configuration have not been carried over.
